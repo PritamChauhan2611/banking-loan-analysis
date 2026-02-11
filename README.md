@@ -82,8 +82,8 @@ The pipeline follows a complete **ETL + Analytics workflow** using Python, SQL, 
 ---
 
 ## 👤 Author
-**Milan Kumar**  
+**Pritam Chauhan**  
 - B.Tech CSE | Data Analytics Enthusiast  
-- 🌐 [LinkedIn](https://www.linkedin.com/in/kumarmilann/) | [GitHub](https://github.com/mr-milannn/)  
+- 🌐 [LinkedIn](https://www.linkedin.com/in/pc2611/) | [GitHub](https://github.com/PritamChauhan2611/)  
 
 ---
